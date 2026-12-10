@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b18">
+<title>NEXORA | استودیو دیجیتال زمانیان</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b18;--panel:#10172b;--line:#24304b;--cyan:#39e6ff;--violet:#9271ff;--text:#f4f7ff;--muted:#a4aec5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17254b 0,transparent 36%),var(--bg);color:var(--text);font-family:Vazirmatn,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080b18dd;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:20px;letter-spacing:.5px}.brand img{width:43px;height:43px}.links{display:flex;gap:27px;color:var(--muted);font-size:14px}.links a:hover{color:var(--cyan)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border-radius:12px;background:linear-gradient(110deg,var(--cyan),#7b8dff);color:#06101b;font-weight:900;border:0;cursor:pointer;font-family:inherit;box-shadow:0 8px 30px #39e6ff20}.btn.secondary{background:#ffffff0b;color:var(--text);border:1px solid var(--line);box-shadow:none}
+.hero{padding:105px 0 90px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.tag{display:inline-block;padding:7px 13px;border:1px solid #39e6ff55;border-radius:50px;color:var(--cyan);font-size:13px;background:#39e6ff0b}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.25;margin:20px 0}.gradient{background:linear-gradient(90deg,var(--cyan),#a48aff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);line-height:2;font-size:17px;max-width:600px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.orb{height:360px;border-radius:35px;border:1px solid #52648b55;background:linear-gradient(145deg,#172443,#0b1020 65%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 30px 90px #0008}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #39e6ff55;border-radius:50%;width:260px;height:260px;transform:rotateX(65deg)}.orb:after{width:340px;height:340px;border-color:#9271ff55}.monogram{font-size:100px;font-weight:900;letter-spacing:-12px;background:linear-gradient(120deg,var(--cyan),#a48aff);color:transparent;background-clip:text;text-shadow:0 0 60px #39e6ff55;z-index:1}
+section{padding:70px 0}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:32px;margin:0 0 10px}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#121b32,#0d1324);border:1px solid var(--line);border-radius:19px;padding:25px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#39e6ff88}.icon{font-size:27px}.card h3{margin:12px 0 7px}.card p{color:var(--muted);line-height:1.9;font-size:14px;margin:0}.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.aboutbox{padding:32px;border-radius:22px;background:linear-gradient(140deg,#142342,#11152a);border:1px solid var(--line)}.aboutbox p{color:var(--muted);line-height:2}.order{max-width:760px;margin:auto;background:#10172b;border:1px solid var(--line);border-radius:22px;padding:30px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}label{font-size:14px;color:#cbd5ec}input,select,textarea{background:#090f20;border:1px solid #2a3857;color:white;border-radius:10px;padding:13px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--cyan)}textarea{min-height:120px;resize:vertical}.note{color:var(--muted);font-size:12px;line-height:1.8;margin-top:14px}.status{margin-top:14px;color:var(--cyan);font-size:14px;min-height:24px}.admin{display:none}.admin.show{display:block}.adminbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.orders{display:grid;gap:12px;margin-top:20px}.orderitem{background:#090f20;border:1px solid var(--line);border-radius:13px;padding:17px}.orderitem small{color:var(--muted)}footer{border-top:1px solid #ffffff18;padding:27px 0;color:var(--muted);text-align:center;font-size:13px}footer strong{color:var(--text)}.adminlink{opacity:.5;font-size:11px;margin-right:8px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:70px 0}.orb{height:250px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.links{display:none}}@media(max-width:540px){.grid,.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:42px}.order{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><img src="logo.svg" alt="Nexora logo"><span>NEXORA<span class="gradient">.</span></span></a>
+<nav class="links"><a href="#services">خدمات</a><a href="#about">درباره ما</a><a href="#order">ثبت سفارش</a></nav>
+<a class="btn" href="#order">شروع یک پروژه</a>
+</div></header>
+<main>
+<div class="wrap hero">
+<div><span class="tag">DIGITAL • CODE • CREATIVE</span><h1>ایده‌ات رو به<br><span class="gradient">واقعیت دیجیتال</span> تبدیل کن.</h1><p>در NEXORA، از طراحی وب‌سایت تا توسعه نرم‌افزار و راهکارهای هوشمند، برای ساختن تجربه‌های دیجیتال متفاوت کنار تو هستیم.</p><div class="actions"><a class="btn" href="#order">ثبت سفارش پروژه</a><a class="btn secondary" href="#services">مشاهده خدمات</a></div></div>
+<div class="orb"><div class="monogram">N<span style="font-size:65px">X</span></div></div>
+</div>
+<section id="services"><div class="wrap"><div class="section-head"><h2>چه کاری برات انجام می‌دیم؟</h2><p>از ایده اولیه تا محصول نهایی</p></div><div class="grid">
+<div class="card"><div class="icon">⌘</div><h3>طراحی وب‌سایت</h3><p>طراحی سایت شرکتی، شخصی، فروشگاهی و صفحات اختصاصی با ظاهر مدرن.</p></div>
+<div class="card"><div class="icon">⌨</div><h3>برنامه‌نویسی</h3><p>پیاده‌سازی ابزارها، اسکریپت‌ها و نرم‌افزارهای متناسب با نیاز پروژه.</p></div>
+<div class="card"><div class="icon">✦</div><h3>هوش مصنوعی</h3><p>ایده‌پردازی و ساخت راهکارهای هوشمند و اتوماسیون فرایندها.</p></div>
+<div class="card"><div class="icon">▣</div><h3>اپلیکیشن</h3><p>طراحی تجربه کاربری و توسعه اپلیکیشن‌ها و نمونه‌های اولیه.</p></div>
+<div class="card"><div class="icon">◈</div><h3>طراحی رابط کاربری</h3><p>طراحی UI/UX تمیز، کاربردی و هماهنگ با هویت برند.</p></div>
+<div class="card"><div class="icon">⚙</div><h3>مشاوره فنی</h3><p>بررسی ایده، انتخاب فناوری مناسب و برنامه‌ریزی مسیر اجرا.</p></div>
+</div></div></section>
+<section id="about"><div class="wrap about"><div><span class="tag">ABOUT NEXORA</span><h2 style="font-size:32px">تکنولوژی، با امضای خلاقیت.</h2><p style="color:var(--muted);line-height:2">NEXORA استودیوی پروژه‌های دیجیتال محمد صالح زمانیان است؛ جایی برای تبدیل ایده‌های جذاب به راهکارهای کاربردی، دقیق و خوش‌ساخت.</p></div><div class="aboutbox"><h3>محمد صالح زمانیان</h3><p>مدیر و مسئول اجرای پروژه‌ها<br>برای ثبت سفارش، فرم روبه‌رو را تکمیل کن تا جزئیات پروژه‌ات مشخص شود.</p><a class="btn" href="#order">ثبت درخواست همکاری</a></div></div></section>
+<section id="order"><div class="wrap"><div class="section-head"><h2>پروژه‌ات رو سفارش بده</h2><p>چند مورد کوتاه رو وارد کن تا درخواستت آماده بشه.</p></div><form class="order" id="orderForm"><div class="formgrid">
+<div class="field"><label for="name">نام و نام خانوادگی</label><input id="name" required placeholder="نام شما"></div>
+<div class="field"><label for="contact">راه ارتباطی</label><input id="contact" required placeholder="شماره تماس یا ایمیل"></div>
+<div class="field"><label for="type">نوع پروژه</label><select id="type"><option>طراحی وب‌سایت</option><option>برنامه‌نویسی</option><option>اپلیکیشن</option><option>هوش مصنوعی</option><option>طراحی UI/UX</option><option>سایر</option></select></div>
+<div class="field"><label for="budget">بودجه تقریبی</label><select id="budget"><option>هنوز مشخص نیست</option><option>کمتر از ۵ میلیون تومان</option><option>۵ تا ۱۵ میلیون تومان</option><option>۱۵ تا ۳۰ میلیون تومان</option><option>بیشتر از ۳۰ میلیون تومان</option></select></div>
+<div class="field full"><label for="details">توضیحات پروژه</label><textarea id="details" required placeholder="چه چیزی می‌خواهی ساخته شود؟"></textarea></div>
+<div class="field full"><button class="btn" type="submit">ثبت درخواست</button></div>
+</div><div class="status" id="formStatus" aria-live="polite"></div><p class="note">نسخه نمایشی: سفارش‌ها فعلاً فقط در همین مرورگر ذخیره می‌شوند و به مدیر سایت ارسال نمی‌شوند. برای دریافت واقعی سفارش‌ها از همه دستگاه‌ها، باید سایت به بک‌اند یا سرویس فرم متصل شود.</p></form></div></section>
+<section id="admin" class="admin"><div class="wrap"><div class="adminbar"><div><span class="tag">ADMIN PANEL</span><h2>مدیریت سفارش‌ها</h2></div><button class="btn secondary" id="logout">خروج</button></div><div class="orders" id="ordersList"></div></div></section>
+<section id="login"><div class="wrap" style="text-align:center"><button class="btn secondary" id="loginToggle">ورود مدیر سایت</button><form class="order" id="loginForm" style="display:none;max-width:420px;margin:20px auto"><h3>ورود مدیریت</h3><div class="field"><label>نام کاربری</label><input id="username" autocomplete="username" required></div><div class="field" style="margin-top:12px"><label>رمز عبور</label><input id="password" type="password" autocomplete="current-password" required></div><button class="btn" style="margin-top:16px;width:100%">ورود</button><div class="status" id="loginStatus"></div></form></div></section>
+</main>
+<footer><div class="wrap">© تمامی حقوق این سایت متعلق به <strong>محمد صالح زمانیان</strong> است. <span class="adminlink">NEXORA</span></div></footer>
+<script>
+/* نسخه نمایشی: احراز هویت سمت مرورگر امن نیست. برای انتشار واقعی، ورود مدیر باید سمت سرور پیاده‌سازی شود. */
+const ADMIN_USER = "mrshadow";
+const ADMIN_PASS = "1388Qeii@";
+const $ = id => document.getElementById(id);
+function getOrders(){try{return JSON.parse(localStorage.getItem("nexora_orders")||"[]")}catch(e){return []}}
+$("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const item={name:$("name").value,contact:$("contact").value,type:$("type").value,budget:$("budget").value,details:$("details").value,date:new Date().toLocaleString("fa-IR")};
+ const orders=getOrders();orders.unshift(item);localStorage.setItem("nexora_orders",JSON.stringify(orders));
+ $("formStatus").textContent="درخواست در این مرورگر ذخیره شد. برای ارسال واقعی باید روش دریافت سفارش فعال شود.";
+ $("orderForm").reset();
+});
+$("loginToggle").onclick=()=>{$("loginForm").style.display=$("loginForm").style.display==="block"?"none":"block"};
+function renderOrders(){
+ const list=$("ordersList"),orders=getOrders();
+ list.innerHTML=orders.length?orders.map(o=>`<article class="orderitem"><strong>${escapeHtml(o.name)}</strong> — ${escapeHtml(o.type)}<br><small>${escapeHtml(o.contact)} · ${escapeHtml(o.date)} · ${escapeHtml(o.budget)}</small><p>${escapeHtml(o.details)}</p></article>`).join(""):"<p style='color:var(--muted)'>هنوز سفارشی در این مرورگر ثبت نشده است.</p>";
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("loginForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ if($("username").value===ADMIN_USER && $("password").value===ADMIN_PASS){
+  $("admin").classList.add("show");$("loginStatus").textContent="";renderOrders();$("admin").scrollIntoView({behavior:"smooth"});
+ }else $("loginStatus").textContent="نام کاربری یا رمز عبور اشتباه است.";
+});
+$("logout").onclick=()=>{$("admin").classList.remove("show");$("loginForm").reset()};
+</script>
+</body></html>
